@@ -1,0 +1,44 @@
+# --- MathWorks Minidrone Competition kit (not included) ---
+tasks/
+libraries/
+mainModels/
+support/
+nonlinearAirframe/
+linearAirframe/
+utilities/
+resources/
+tests/
+*.prj
+initData.mat
+
+# --- Build output / code generation ---
+work/
+slprj/
+*.slxc
+*.elf
+*.o
+*.so
+*.obj
+*.mk
+*.rsp
+*_ert_rtw/
+*_grt_rtw/
+codegen/
+
+# --- Simulink / MATLAB temp files ---
+*.autosave
+*.asv
+*.slx.r20*
+*.mdl.r20*
+
+# --- Videos ---
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.MOV
+*.mkv
+
+# --- OS ---
+.DS_Store
+Thumbs.db

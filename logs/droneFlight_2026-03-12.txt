@@ -1,0 +1,107 @@
+Memory from 0x8000 to 0x1f7000 locked
+Memory from 0x1ff000 to 0x204000 locked
+/tmp/.dragon-prog.lock locked.
+Setting PWM frequency: reg value 0x0
+INIT libVision with [160 x 120]
+rsedu_control(): Control processing thread id = 1082094688 
+rsedu_control(): Control thread policy = 2 pri=32
+rsedu_control(): Battery output voltage Integrated:  3.85 V - 100 percents
+rsedu_control(): used: 0, users: 0, gyrotemp 47.909412, acctemp 0.000000, presstmp 39.910000 
+rsedu_control(): Waiting for optical flow connection...
+rsedu_control(): Got optical flow connection, 60!
+create_referencevalserver_thread(): stack size before reference value thread creation 8388608 err=0
+create_referencevalserver_thread(): reference value server thread id = 1082094688 
+create_referencevalserver_thread(): reference value server  policy = 2 pri=32
+create_referencevalserver_thread(): Reference Server Thread created successfully
+create_referencevalserver_thread(): stacksize after reference thread creation 16384 
+rsedu_control(): Waiting for connection request from host! 
+
+
+ **** Sensor Values **** 
+rsedu_control(): sonar altitude: 0.000000meters, pressure: 102162.796875pascal, gyrotemp: 47.900589celsius
+rsedu_control(): gyro x: -0.011676rad/s, y: -0.003199rad/s, z: -0.012838rad/s
+rsedu_control(): accel x: 0.182840m/s2, y: 0.020962m/s2, z: -8.863339m/s2
+rsedu_control(): Battery output voltage Integrated:  3.85V - 100 percents
+create_background_thread(): ext thread inherit scheduler option error=0
+create_background_thread(): value of detach status=0
+create_background_thread(): stacksize before thread creation err=0
+create_background_thread(): value of scheduler policy status=0
+create_background_thread(): value of scheduler param status=0
+keyboardserver_thread(): Entered the Keyboard Server thread... 
+create_background_thread(): External mode Thread created successfully
+create_background_thread(): stacksize after ext thread creation 16384 
+rsedu_of(): SUCCESS optical flow FIFO exists! 
+keyboardserver_thread(): Successfully created socket... 
+keyboardserver_thread(): Bind socket... 
+keyboardserver_thread(): Bind completed .. listening to the socket !
+create_image_thread(): Image thread policy = 2 and priority=10
+create_image_thread(): Image thread inherit scheduler option error=0
+create_image_thread(): value of detach status=0
+create_image_thread(): stacksize before thread creation err=0
+create_image_thread(): value of scheduler policy status=0
+create_image_thread(): value of scheduler param status=0
+create_image_thread(): Image Thread created successfully
+extmode_thread(): External mode thread policy = 0 and priority=0
+
+** starting the model **
+keyboardserver_thread(): Received connection from the host! 
+keyboardserver_thread(): Successfully created GUI socket... 
+keyboardserver_thread(): Bind GUI socket...
+keyboardserver_thread(): Bind completed .. listening to the GUI socket !
+rsedu_control(): Waiting for takeoff command from host! 
+ TakeOff Sequence Initiated !! 
+The flight duration is set to Simulation Stop Time of = 100 seconds and powergain is set to = 80
+rsedu_control(): Simulink model init started! 
+rsedu_control(): Simulink model init completed! 
+rsedu_control(): Initializing Calibration Data! 
+rsedu_control(): Drone Motors Activated! 
+keyboardserver_thread(): Received connection to GUI from the host! 
+rsedu_control(): Calibrating Data . . . 
+rsedu_control(): Batterylevel: 100.000000
+rsedu_control(): Sensorcal: 0.177476 :: 0.006304 :: -8.885358 :: -0.011625 :: -0.002861 :: -0.013673 :: 102161.398438 :: 0.000000 
+ *************************************** Data_block_start *************************************************** 
+rsedu_control(): Motors Powered. Ready for Take-Off ! 
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 83ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 79ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 85ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 83ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 88ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 80ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 85ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 83ms
+
+ **** Sensor Values when counter = 600 **** 
+rsedu_control(): sonar altitude: 0.445881meters, pressure: 102156.250000pascal, gyrotemp: 48.000587celsius
+rsedu_control(): gyro x: 0.710756rad/s, y: 3.821312rad/s, z: -1.578460rad/s
+rsedu_control(): accel x: -0.864877m/s2, y: -0.055668m/s2, z: -9.725656m/s2
+rsedu_control(): Battery output voltage Integrated:  3.61V - 76 percents
+rsedu_control(): motor values : 410.000000 369.000000 400.000000 360.000000
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 95ms
+rsedu_of(): flow: (0.081384, 0.056437, 0.000000, 1.000000, 0.500000)
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 84ms
+rsedu_vision(): Entered... 
+rsedu_vision(): Exited. Time taken to process the image = 80ms
+rsedu_vision(): Entered... 
+rsedu_control(): Flight crash detected (accelerometer): shutting down motors now. accel x: -80.390854m/s2, y: -67.605354m/s2, z: 66.622505m/s2
+rsedu_control(): Flight Completed after 682 cycles ... DONE 
+RSEDU_image_processing: Average image processing time is 84ms 
+rsedu_control(): Good night! 
+ 
+Shut down and clean up
+----------------------
+Setting PWM frequency: reg value 0x0
+Setting PWM 0 0 0 0
+Flushing filesystems...
+    flush done.
+Dragon returned = 
+############################
