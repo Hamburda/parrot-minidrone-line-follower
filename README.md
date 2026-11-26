@@ -82,16 +82,24 @@ So the drone took off and hovered briefly on the real hardware, but this flight 
 
 ## How to use
 
-1. Install MATLAB and Simulink with the **[Simulink Support Package for Parrot Minidrones](https://www.mathworks.com/hardware-support/parrot-minidrones.html)**.
-2. Get the official **MathWorks Minidrone Competition** project kit and open its project (`.prj`).
-3. Replace the kit's `controller/flightControlSystem.slx` with the one from this repository.
-4. Run it in simulation, or deploy it to a Parrot Mambo with the support package (Hardware tab → **Build, Deploy & Start**).
+The same controller, `controller/flightControlSystem.slx`, runs both in simulation and on the real drone. Only the way you run it changes.
 
----
+### In simulation
 
-## Simulation version
+1. Install the official **MathWorks Minidrone Competition** kit.
+2. Replace the kit's `controller/flightControlSystem.slx` with the one from this repository.
+3. Open `MinidroneCompetition.prj`.
+4. Run `mainModels/parrotMinidroneCompetition.slx`.
 
-Coming soon.
+The debug video windows (**Camera fata** / **Camera stanga** / **Camera dreapta**: front, left and right camera views) and the `fprintf` messages from `drone_logic` appear only in simulation.
+
+### On the real drone
+
+1. Install the **[Simulink Support Package for Parrot Minidrones](https://www.mathworks.com/hardware-support/parrot-minidrones.html)** and connect the drone.
+2. Open `flightControlSystem.slx`.
+3. Use **Deploy / Build**. The model is already configured for the **PARROT Mambo** (`ert.tlc`).
+
+The video viewers and the `fprintf` calls (declared with `coder.extrinsic`) are skipped automatically during code generation, so nothing needs to be removed before deploying.
 
 ---
 
